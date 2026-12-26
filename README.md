@@ -432,7 +432,7 @@ host_name: MyStarCLIServer
 ### Prerequisites
 
 - Go 1.26.0 or later for source builds and the kit API; production binaries use
-  Go 1.27.4 (prebuilt binaries do not require a Go installation).
+  Go 1.27.5 (prebuilt binaries do not require a Go installation).
 
 ### Building
 
